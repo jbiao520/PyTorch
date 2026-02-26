@@ -1,0 +1,25 @@
+# PyTorch Learning Project Dependencies
+# =====================================
+# 基础依赖
+numpy>=1.24.0
+matplotlib>=3.7.0
+
+# PyTorch (根据您的系统选择合适的安装方式)
+# CPU版本: pip install torch torchvision torchaudio
+# GPU版本(CUDA): 请访问 https://pytorch.org/get-started/locally/ 获取安装命令
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+
+# NLP和LLM相关
+transformers>=4.30.0
+tokenizers>=0.13.0
+datasets>=2.12.0
+
+# 工具库
+tqdm>=4.65.0
+jupyter>=1.0.0
+jupyterlab>=4.0.0
+
+# 可选：中文NLP支持
+# jieba>=0.42.1
